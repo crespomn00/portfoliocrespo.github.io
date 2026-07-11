@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Crespo</title>
+    <style>
+        .timeline {
+            position: relative;
+            margin: 30px 0;
+            padding-left: 30px;
+            border-left: 3px solid #e2e8f0;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 40px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -37px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #B6B09F;
+            border: 3px solid #fff;
+        }
+        .timeline-date {
+            font-weight: bold;
+            color: #B6B09F;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        .timeline-title {
+            font-size: 1.25rem;
+            color: #2d3748;
+            margin-bottom: 5px;
+        }
+        .timeline-org {
+            font-style: italic;
+            color: #718096;
+            margin-bottom: 10px;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav>
+        <h2 class="logo">Portfolio Crespo</h2>
+
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang Saya</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>
+            Halo, Saya <span>Crespo Mahesa</span>
+        </h1>
+        <h3>
+            Graphics Designer & 2D Animator
+        </h3>
+        <p>
+            Kreator visual yang berfokus pada desain grafis, pembuatan logo, dan animasi kreatif. Membantu membangun identitas visual yang kuat
+            melalui perpaduan konsep, warna, dan elemen desain.
+        </p>
+        <a href="#project" class="btn">
+            Lihat Project
+        </a>
+    </div>
+
+    <div class="hero-img">
+        <img src="foto/foto3.png"
+        alt="profile">
+    </div>
+</section>
+
+
+
+<!-- About -->
+<section id="about" class="section">
+    <h2>Tentang Saya</h2>
+    <p>
+        Saya adalah seorang kreator visual yang berfokus pada desain grafis, pembuatan logo, dan animasi kreatif. Saya membantu membangun identitas visual yang kuat melalui perpaduan konsep, warna, dan elemen desain yang memiliki karakter.
+Bagi saya, desain bukan hanya tentang membuat sesuatu terlihat menarik, tetapi bagaimana sebuah karya mampu menyampaikan pesan, menciptakan kesan, dan membangun koneksi dengan audiens.
+Saya selalu mengutamakan kreativitas, detail, dan kualitas dalam setiap proyek yang saya kerjakan — mulai dari ide awal hingga menjadi sebuah karya visual yang siap digunakan.
+    </p>
+</section>
+
+<section id="pengalaman" class="section">
+            <h2>Pengalaman</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2023 - Sekarang</div>
+                    <div class="timeline-title">Visual Jockey</div>
+                    <div class="timeline-org">Freelance</div>
+                    <p>Mengoperasikan sistem visual live performance, 
+                        menyiapkan dan mengelola konten visual, serta menyelaraskan tampilan visual dengan musik 
+                        untuk menciptakan pengalaman pertunjukan yang menarik dan imersif.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 - Sekarang</div>
+                    <div class="timeline-title">Show Management</div>
+                    <div class="timeline-org">Aluhsun Live</div>
+                    <p>Mengkoordinasikan operasional acara, mengelola rundown dan kebutuhan talent, 
+                        serta memastikan komunikasi antar divisi berjalan efektif sehingga acara dapat 
+                        terlaksana dengan lancar dan tepat waktu.</p>
+                </div>
+
+            </div>
+ </section>
+
+
+<!-- Project -->
+<section id="project" class="section">
+<h2>Project Saya</h2>
+    <div class="cards">
+        <div class="card">
+            <h3><a href="design.html" style="color: white; text-decoration: none;" >Logofolio</a></h3>
+            <p style="color: #B6B09F;">Koleksi desain logo yang dirancang untuk membangun identitas brand yang kuat, unik, dan mudah dikenali.</p>
+        </div>
+
+    <div class="card">
+            <h3><a href="design-graphics.html" style="color: white; text-decoration: none;"> Graphics Design Portfolio</a></h3>
+            <p style="color: #B6B09F;">Eksplorasi visual melalui perpaduan warna, layout, dan konsep kreatif untuk menciptakan desain yang memiliki pesan dan karakter.</p>
+    </div>
+    <div class="card">
+        <h3><a href="visual.html" style="color: white; text-decoration: none;">Visual Portfolio</a></h3>
+        <p style="color: #B6B09F;">Kumpulan eksperimen visual yang menggabungkan kreativitas dan strategi desain untuk menghasilkan karya yang memiliki identitas dan daya tarik.</p>
+
+    </div>
+</div>
+
+</section>
+<!-- Contact -->
+<section id="contact" class="section">
+    <h2>Contact</h2>
+        <p>Email: crespomahesa00@email.com | Instagram: @crspmhsa | Whatsapp: 081236996923</p>
+</section>
+
+<footer>
+    <p>© 2026 Portfolio's Crespo. All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>
